@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="244.039" height="212.469" viewBox="0 0 244.039 212.469">
+  <g id="Group_19272" data-name="Group 19272" transform="translate(-561 -132.531)">
+    <g id="Group_19249" data-name="Group 19249" transform="translate(0 0.242)">
+      <path id="Path_26665" data-name="Path 26665" d="M384.653,212.4h1.439v-1.439a.666.666,0,0,1,1.331,0V212.4h1.438a.666.666,0,0,1,0,1.331h-1.438v1.439a.666.666,0,1,1-1.331,0v-1.439h-1.439a.666.666,0,1,1,0-1.331Z" transform="translate(206.99 0.967)" fill="none" stroke="#0ec161" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1"/>
+      <path id="Path_26665-2" data-name="Path 26665" d="M384.653,212.4h1.439v-1.439a.666.666,0,0,1,1.331,0V212.4h1.438a.666.666,0,0,1,0,1.331h-1.438v1.439a.666.666,0,1,1-1.331,0v-1.439h-1.439a.666.666,0,1,1,0-1.331Z" transform="translate(269.221 -55.533)" fill="none" stroke="#0ec161" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1"/>
+      <g id="Ellipse_509" data-name="Ellipse 509" transform="translate(561 189.298)" fill="none" stroke="#0ec161" stroke-width="0.7">
+        <circle cx="1.5" cy="1.5" r="1.5" stroke="none"/>
+        <circle cx="1.5" cy="1.5" r="1.15" fill="none"/>
+      </g>
+      <g id="Ellipse_533" data-name="Ellipse 533" transform="translate(689 251.298)" fill="none" stroke="#0ec161" stroke-width="0.7">
+        <circle cx="1.5" cy="1.5" r="1.5" stroke="none"/>
+        <circle cx="1.5" cy="1.5" r="1.15" fill="none"/>
+      </g>
+      <path id="Path_27329" data-name="Path 27329" d="M384.653,212.4h1.439v-1.439a.666.666,0,0,1,1.331,0V212.4h1.438a.666.666,0,0,1,0,1.331h-1.438v1.439a.666.666,0,1,1-1.331,0v-1.439h-1.439a.666.666,0,1,1,0-1.331Z" transform="translate(355.221 38.237)" fill="none" stroke="#0ec161" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1"/>
+      <g id="Ellipse_534" data-name="Ellipse 534" transform="translate(786 286.298)" fill="none" stroke="#0ec161" stroke-width="0.7">
+        <circle cx="1.5" cy="1.5" r="1.5" stroke="none"/>
+        <circle cx="1.5" cy="1.5" r="1.15" fill="none"/>
+      </g>
+      <g id="Ellipse_535" data-name="Ellipse 535" transform="translate(796 254.298)" fill="none" stroke="#0ec161" stroke-width="0.7">
+        <circle cx="1.5" cy="1.5" r="1.5" stroke="none"/>
+        <circle cx="1.5" cy="1.5" r="1.15" fill="none"/>
+      </g>
+      <path id="Path_27330" data-name="Path 27330" d="M384.653,212.4h1.439v-1.439a.666.666,0,0,1,1.331,0V212.4h1.438a.666.666,0,0,1,0,1.331h-1.438v1.439a.666.666,0,1,1-1.331,0v-1.439h-1.439a.666.666,0,1,1,0-1.331Z" transform="translate(415.013 -17.993)" fill="none" stroke="#0ec161" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1" opacity="0.51"/>
+      <g id="Ellipse_536" data-name="Ellipse 536" transform="translate(794.5 148.298)" fill="none" stroke="#0ec161" stroke-width="0.7">
+        <circle cx="1.5" cy="1.5" r="1.5" stroke="none"/>
+        <circle cx="1.5" cy="1.5" r="1.15" fill="none"/>
+      </g>
+      <g id="Ellipse_537" data-name="Ellipse 537" transform="translate(724.5 169.298)" fill="none" stroke="#0ec161" stroke-width="0.7">
+        <circle cx="1.5" cy="1.5" r="1.5" stroke="none"/>
+        <circle cx="1.5" cy="1.5" r="1.15" fill="none"/>
+      </g>
+      <circle id="Ellipse_491" data-name="Ellipse 491" cx="75.12" cy="75.12" r="75.12" transform="translate(579 238.523) rotate(-45)" fill="#0ec161" opacity="0.09"/>
+      <rect id="Rectangle_1935" data-name="Rectangle 1935" width="86.911" height="86.911" rx="43" transform="translate(639.545 195.068)" fill="#47c644"/>
+      <path id="Path_27327" data-name="Path 27327" d="M24.829,66.616,39.1,80.891l28.55-28.55" transform="translate(636.759 171.907)" fill="none" stroke="#fefefe" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    </g>
+  </g>
+</svg>

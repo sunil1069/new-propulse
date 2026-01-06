@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="61" height="61" viewBox="0 0 61 61">
+  <g id="Group_19676" data-name="Group 19676" transform="translate(-775 -501)">
+    <circle id="Ellipse_552" data-name="Ellipse 552" cx="30.5" cy="30.5" r="30.5" transform="translate(775 501)" fill="#e8e8e8"/>
+    <g id="Group_12883_6_" data-name="Group 12883 (6)" transform="translate(791.27 519.844)">
+      <path id="Path_27340" data-name="Path 27340" d="M2.633,3.933V3.074A2.5,2.5,0,0,1,3.44,1.256,2.849,2.849,0,0,1,5.379.5H23.686a2.849,2.849,0,0,1,1.939.756,2.5,2.5,0,0,1,.807,1.818V16.8a2.5,2.5,0,0,1-.807,1.818,2.85,2.85,0,0,1-1.939.756h-.915" transform="translate(1.528)" fill="none" stroke="#414141" stroke-linejoin="round" stroke-width="1.5"/>
+      <path id="Path_27341" data-name="Path 27341" d="M3.132,2.25H20.753a3.306,3.306,0,0,1,3.381,3.217V18.554a3.306,3.306,0,0,1-3.381,3.217H3.132A3.306,3.306,0,0,1-.249,18.554V5.467A3.306,3.306,0,0,1,3.132,2.25ZM20.753,20.271a1.807,1.807,0,0,0,1.881-1.717V5.467A1.807,1.807,0,0,0,20.753,3.75H3.132A1.807,1.807,0,0,0,1.251,5.467V18.554a1.807,1.807,0,0,0,1.881,1.717Z" transform="translate(0 1.791)" fill="#414141"/>
+      <path id="Path_27342" data-name="Path 27342" d="M5.338,8.186a1.7,1.7,0,0,1-1.76-1.638,1.7,1.7,0,0,1,1.76-1.638A1.7,1.7,0,0,1,7.1,6.548,1.7,1.7,0,0,1,5.338,8.186Z" transform="translate(2.204 3.158)" fill="none" stroke="#414141" stroke-miterlimit="10" stroke-width="1.5"/>
+      <path id="Path_27343" data-name="Path 27343" d="M9.3,12.764l4.986-4.633A1.856,1.856,0,0,1,16.7,8.066l6.683,5.528m-9.681,4.1L6.918,11.375A1.831,1.831,0,0,0,5.753,10.9a1.851,1.851,0,0,0-1.206.377L.5,14.413" transform="translate(0 5.123)" fill="none" stroke="#414141" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+    </g>
+  </g>
+</svg>

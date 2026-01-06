@@ -1,0 +1,34 @@
+.preview-box {
+	border: 1px solid #ddd;
+	border-radius: 6px;
+	margin-bottom: 10px;
+	display: flex;
+	align-items: center;
+	padding: 10px;
+}
+
+.preview-box img {
+	height: 50px;
+	width: 50px;
+	object-fit: cover;
+	border-radius: 50%;
+	margin-right: 15px;
+}
+
+.preview-info h5 {
+	margin: 0;
+	font-size: 14px;
+}
+
+.preview-info p {
+	margin: 0;
+	font-size: 13px;
+	color: gray;
+}
+
+.btn-delete {
+	margin-left: auto;
+}
+.starRequired{
+color:red;	
+}

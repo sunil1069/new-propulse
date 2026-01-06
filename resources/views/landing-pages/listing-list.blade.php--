@@ -1,0 +1,606 @@
+@extends('landing-pages.layouts.app')
+@section('content')
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+.propPulse-item {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.real-listings-post-item {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.real-listings-post-thumbnail img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+.detailsImgWrap .img {
+    width: 100%;
+    height: 240px;
+    overflow: hidden;
+    border-radius: 10px;
+    position: relative;
+}
+
+.detailsImgWrap .img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.detailsImgWrap .price {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    background: rgba(0, 0, 0, 0.7);
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+.detailsImgWrap .iconWrap {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+
+
+i.favorite-toggle.fas.active {
+    color: red !important; 
+    transition: color 0.3s ease;
+}
+
+i.favorite-toggle.far {
+    color: #ccc;
+}
+  </style>   
+   
+        <form class="search-box" action="{{ route('filter-property') }}" method="GET">
+    
+        <div class="container">
+            <div class="searchWrap">
+
+            <div class="search-item flex-grow-1">
+                <p>City Property Name or Location</p>
+                <h5><input type="text" name="location" value="Osaka, Japan" ></h5>
+            </div>
+
+            <div class="search-item">
+                <p>Check In</p>
+                <div class="input-wrap">
+                <input type="date" name="checkin" value="{{ request('checkin') }}" >
+                <span class="arrow"></span>
+                </div>
+            </div>
+
+            <div class="search-item">
+                <p>Check Out</p>
+                <div class="input-wrap">
+                <input type="date" name="checkout" value="{{ request('checkout') }}" >
+                <span class="arrow"></span>
+                </div>
+            </div>
+
+            <div class="search-item">
+                <p>Who?</p>
+                <div class="input-wrap">
+                <input type="number" id="guestCount" name="guestCount" value="{{ request('guestCount') }}" min="1">
+                <select name="guestType" id="guestType" >
+                    <option value="Adults" selected>Adults</option>
+                    <option value="Children">Children</option>
+                </select>
+                <span class="arrow"></span>
+                </div>
+            </div>
+
+            <div class="btnWrap">
+                <button type="submit"><i class="icon icon-search"></i></button>
+            </div>
+           
+            </div>
+        </div>
+     
+        <!-- Search ends here -->
+
+        <!-- Details starts here -->
+         <div class="pt-30 pb-30 mb-5">
+            <div class="container">
+                <div class="row ">
+                    <div class="col-lg-3">
+                        <div class="filter-sidebar">
+                            <div class="map-container">
+                                <div class="map-box">
+                                    <iframe
+                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3281.693393486833!2d135.49595067588942!3d34.66933928605625!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6000e71d66f52d33%3A0x7bdbd9cf61e3478b!2sOsaka%2C%20Japan!5e0!3m2!1sen!2sjp!4v1698140886628!5m2!1sen!2sjp"
+                                    allowfullscreen=""
+                                    loading="lazy"
+                                    referrerpolicy="no-referrer-when-downgrade"
+                                    ></iframe>
+                                </div>
+                                <button class="view-map-btn" onclick="window.open('https://www.google.com/maps/place/Osaka,+Japan', '_blank')">
+                                    View in map
+                                </button>
+                            </div>
+
+                            <div class="accordion" id="filterAccordion">
+                                <div class="accordion-item">
+                                    <h5 class="accordion-header" id="headingBooking">
+                                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseBooking">
+                                        Booking options
+                                    </button>
+                                    </h5>
+                                    <div id="collapseBooking" class="accordion-collapse collapse show" data-bs-parent="#filterAccordion">
+                                    <div class="accordion-body">
+                                        <div class="row g-3">
+                                        <div class="col-6">
+                                            <button>
+                                                <div class="iconWrap"><i class=" icon icon-key"></i></div>
+                                                Self check-in
+                                            </button>
+                                        </div>
+                                        <div class="col-6">
+                                            <button>
+                                                <div class="iconWrap"><i class=" icon icon-instant-book"></i></div>
+                                                    Instant Book
+                                                </button>
+                                            </div>
+                                        <div class="col-6">
+                                            <button>
+                                                <div class="iconWrap"><i class=" icon icon-pets"></i></div>
+                                                    Allow Pets
+                                            </button>
+                                        </div>
+                                        <div class="col-6">
+                                            <button>
+                                                <div class="iconWrap"><i class=" icon icon-swimming-pool"></i></div>
+                                                Swimming Pool
+                                            </button>
+                                        </div>
+                                        </div>
+                                    </div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header" id="headingType">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseType">
+                                        Type of place
+                                    </button>
+                                    </h2>
+                                    <div id="collapseType" class="accordion-collapse collapse" data-bs-parent="#filterAccordion">
+                                    <div class="accordion-body d-flex gap-2">
+                                        <button class="px-1">All type</button>
+                                        <button class="px-1">Room</button>
+                                        <button class="px-1">Full House</button>
+                                    </div>
+                                    </div>
+                                </div>
+
+                                <!-- Price Range -->
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header" id="headingPrice">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapsePrice">
+                                        Price range
+                                    </button>
+                                    </h2>
+                                    <div id="collapsePrice" class="accordion-collapse collapse" data-bs-parent="#filterAccordion">
+                                    <div class="accordion-body">
+                                        <div class="price-range">
+                                            <small>Trip price, includes all fees</small>
+                                            <div class="priceRangeWrap">
+                                            <div class="histogram" id="histogram"></div>
+                                            <div class="slider-container">
+                                                <input type="range" min="1000" max="52500" value="1000" id="minRange" step="100">
+                                                <input type="range" min="1000" max="52500" value="52500" id="maxRange" step="100">
+                                            </div>
+                                            <div>
+                                                <!-- <span>Minimum: ₹<span id="minPriceDisplay">2500</span></span>
+                                                <br>
+                                                <span>Maximum: ₹<span id="maxPriceDisplay">52500</span></span> -->
+                                                <input type="hidden" name="min_price" id="minPriceInput" value="1000">
+                                                <input type="hidden" name="max_price" id="maxPriceInput" value="52500">
+                                            </div>
+                                            </div>
+
+                                            <div class="labels">
+                                            <div>
+                                                <p>Minimum</p>
+                                                <div class="d-flex">
+                                                    <h5>¥</h5>
+                                                    <h5 id="minLabel">1000</h5>
+                                                </div>
+                                            </div>
+                                            <div>
+                                                <p>Maximum</p>
+                                                <div class="d-flex">
+                                                    <h5>¥</h5>
+                                                    <h5 id="maxLabel">52,500</h5>
+                                                </div>
+                                            </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    </div>
+                                </div>
+                    
+                                <!-- Rooms and Beds -->
+                                <div class="accordion-item">
+                                <h2 class="accordion-header" id="headingRooms">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseRooms">
+                                    Rooms and beds
+                                    </button>
+                                </h2>
+
+                                <div id="collapseRooms" class="accordion-collapse collapse" data-bs-parent="#filterAccordion">
+                                    <div class="accordion-body">
+                                    <div class="counter-box">
+                                        <span class="label">Bedrooms</span>
+                                        <div class="counter" data-max="10">
+                                        <button class="counter-btn" data-type="minus" aria-label="Decrease bedrooms">−</button>
+                                        <span class="counter-value">Any</span>
+                                        <button class="counter-btn" data-type="plus" aria-label="Increase bedrooms">+</button>
+                                        </div>
+                                    </div>
+
+                                    <div class="counter-box">
+                                        <span class="label">Beds</span>
+                                        <div class="counter" data-max="10">
+                                        <button class="counter-btn" data-type="minus" aria-label="Decrease beds">−</button>
+                                        <span class="counter-value">Any</span>
+                                        <button class="counter-btn" data-type="plus" aria-label="Increase beds">+</button>
+                                        </div>
+                                    </div>
+
+                                    <div class="counter-box">
+                                        <span class="label">Bathrooms</span>
+                                        <div class="counter" data-max="10">
+                                        <button class="counter-btn" data-type="minus" aria-label="Decrease bathrooms">−</button>
+                                        <span class="counter-value">Any</span>
+                                        <button class="counter-btn" data-type="plus" aria-label="Increase bathrooms">+</button>
+                                        </div>
+                                    </div>
+                                    </div>
+                                </div>
+                                </div>
+
+                                <!-- Amenities -->
+                            <div class="accordion-item">
+                                <h2 class="accordion-header" id="headingAmenities">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseAmenities">
+                                        Amenities
+                                    </button>
+                                 </h2>
+                                <div id="collapseAmenities" class="accordion-collapse collapse" data-bs-parent="#filterAccordion">
+                                    <div class="accordion-body amenities">
+                                        @foreach($amenities as $amenity)
+                                            <button class="amenity-btn" type="button" data-id="{{ $amenity->id }}">
+                                                {{ $amenity->name }}
+                                            </button>
+                                        @endforeach
+                                    </div>
+                                </div>
+                            </div>
+
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseProperty">
+                                        Property type
+                                    </button>
+                                    </h2>
+
+                                    <div id="collapseProperty" class="accordion-collapse collapse" data-bs-parent="#filterAccordion">
+                                        <div class="accordion-body propertytype">
+                                            @foreach($propertyType as $propertytype)   
+                                            <button class="propertytype-btn" type="button" data-id="{{ $propertytype->id }}">
+                                                {{ $propertytype->name }}
+                                            </button>
+                                            @endforeach 
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseAccessibility">
+                                        Accessibility features
+                                    </button>
+                                    </h2>
+                                    <div id="collapseAccessibility" class="accordion-collapse collapse" data-bs-parent="#filterAccordion">
+                                    <div class="accordion-body features">
+
+                                         @foreach($additionalfeature as $additionalfeatures)   
+                                            <button class="additional-feature-btn" type="button" data-id="{{ $additionalfeatures->id }}">
+                                                {{ $additionalfeatures->name }}
+                                            </button>
+                                         @endforeach 
+
+                                    </div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseLanguage">
+                                        Host language
+                                    </button>
+                                    </h2>
+                                    <div id="collapseLanguage" class="accordion-collapse collapse" data-bs-parent="#filterAccordion">
+                                    <div class="accordion-body">...</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="filter-toggle-btn">
+                            <span><img src="assets/images/filter.svg" alt=""></span> Filter
+                        </button>
+                    </div>
+
+                   <div class="col-lg-9">
+                        <div class="listingSection">
+                            <div class="listingSecHead">
+                                <h5>Over 1,000 homes in Osaka, Japan</h5>
+                                <div class="search-bar">
+                                    <i class="icon icon-search"></i>
+                                    <input
+                                    type="text"
+                                    class="search-input"
+                                    placeholder="Search by property name"
+                                    />
+                                </div>
+                            </div>
+
+                            <div class="listWrap">
+                            <div class="property-list-container">
+                                <div class="row grid30">
+                                       @foreach($properties as $property)
+                                            <div class="col-lg-4 col-md-6 mb-4">
+                                                <div class="detailsImgWrap">
+
+                                                    {{-- Image Container --}}
+                                                    <div class="img" style="width:100%; height:240px; overflow:hidden; border-radius:10px; position:relative;">
+                                                        @php 
+                                                            if (!empty($property->propertyGallery) && count($property->propertyGallery) > 0) {
+                                                                $coverImage = $property->propertyGallery[0]->images 
+                                                                    ? $imageService->getImageUrl($property->propertyGallery[0]->images) 
+                                                                    : asset('images/p-1.jpg');
+                                                            } else {
+                                                                $coverImage = asset('images/p-1.jpg');
+                                                            }
+                                                        @endphp
+
+                                                        {{-- Image click -> detail page --}}
+                                                        <a href="{{ route('detail-list', $property->id) }}">
+                                                            <img src="{{ $coverImage }}" 
+                                                                alt="{{ $property->title ?? 'Property Image' }}" 
+                                                                style="width:100%; height:100%; object-fit:cover; border-radius:10px;">
+                                                        </a>
+
+                                                        {{-- Price box --}}
+                                                        <div class="price" 
+                                                            style="position:absolute; bottom:10px; left:10px; background:#000000b5; color:#fff; padding:5px 10px; border-radius:5px;">
+                                                            <div>¥{{ number_format($property->weekdayprice ?? $property->weekendprice ?? 0) }} / night</div>
+                                                            <div>{{ $property->bedrooms ?? 0 }} beds</div>
+                                                        </div>
+
+                                                        {{-- Heart icon (click = favorite toggle) --}}
+                                                            <div class="iconWrap" 
+                                                                style="position:absolute; top:10px; right:10px; cursor:pointer; z-index:10;">
+                                                                <i class="favorite-toggle {{ $property->isFavorited ? 'fas active' : 'far' }} fa-heart" 
+                                                                    data-id="{{ $property->id }}" style="font-size:22px; cursor:pointer;"></i>
+                                                            </div>
+                                                    </div>
+
+                                                    {{-- Content below image --}}
+                                                    <div class="cont mt-2">
+                                                        <h5>
+                                                            <a href="{{ route('detail-list', $property->id) }}" 
+                                                            style="text-decoration:none; color:#000;">
+                                                                {{ $property->title ?? 'Untitled Property' }}
+                                                            </a>
+                                                        </h5>
+
+                                                        <p>{{ Str::limit($property->description ?? 'No description available', 100) }}</p>
+
+                                                        <h6>
+                                                            <i class="icon icon-star"></i>
+                                                            {{ number_format($property->rating ?? 0, 2) }} ({{ $property->reviews_count ?? 0 }})
+                                                        </h6>
+                                                    </div>
+
+                                                </div>
+                                            </div>
+                                        @endforeach
+
+
+                                </div>
+                                <div class="paginationWrap">
+                                    {{ $properties->links('pagination::bootstrap-5') }}
+                                </div>
+                                </div>
+                            </div>
+                            <!-- Pagination -->
+                           
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </form>
+         @endsection       
+@section('after-scripts')
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script>
+$(document).ready(function () {
+  
+    function updatePriceRange() {
+        let minVal = parseInt($('#minRange').val());
+        let maxVal = parseInt($('#maxRange').val());
+
+
+        if (minVal > maxVal) {
+            let temp = minVal;
+            minVal = maxVal;
+            maxVal = temp;
+            $('#minRange').val(minVal);
+            $('#maxRange').val(maxVal);
+        }
+
+      
+        $('#minPriceDisplay').text(minVal);
+        $('#maxPriceDisplay').text(maxVal);
+
+    
+        $('#minLabel').text(minVal.toLocaleString());
+        $('#maxLabel').text(maxVal.toLocaleString());
+
+  
+        $('#minPriceInput').val(minVal);
+        $('#maxPriceInput').val(maxVal);
+    }
+
+ 
+    $('#minRange, #maxRange').on('input change', function () {
+        updatePriceRange();
+    });
+
+
+    updatePriceRange();
+
+  
+
+
+  $(document).on('click', '.counter-btn', function(e) {
+        e.preventDefault();
+        let counter = $(this).closest('.counter');
+        let valueElem = counter.find('.counter-value');
+        let max = parseInt(counter.data('max')) || 10;
+        let current = valueElem.text() === 'Any' ? 0 : parseInt(valueElem.text()) || 0;
+
+        if ($(this).data('type') === 'plus' && current < max) {
+            current++;
+        } else if ($(this).data('type') === 'minus' && current > 0) {
+            current--;
+        }
+
+        valueElem.text(current === 0 ? 'Any' : current);
+        applyFilters(); 
+    });
+
+
+
+
+
+    $('.amenity-btn').on('click', function() {
+        $(this).toggleClass('active'); 
+        applyFilters(); 
+    });
+
+       $('.propertytype-btn').on('click', function() {
+        $(this).toggleClass('active');
+        applyFilters();
+       });
+
+       $('.additional-feature-btn').on('click', function() {
+        $(this).toggleClass('active');
+         applyFilters();
+       });
+
+  
+    $(document).on('click', '.pagination a', function(e) {
+        e.preventDefault();
+        let pageUrl = $(this).attr('href');
+        let page = pageUrl.split('page=')[1];
+        applyFilters(page); 
+    });
+
+
+    function applyFilters(page = 1) {
+        let amenities = [];
+        $('.amenity-btn.active').each(function() {
+            amenities.push($(this).data('id'));
+        });
+        let propertyTypes = [];
+        $('.propertytype-btn.active').each(function() {
+            propertyTypes.push($(this).data('id'));
+        });
+
+        let additionalfeature = [];
+        $('.additional-feature-btn.active').each(function() {
+            additionalfeature.push($(this).data('id'));
+        });
+
+        let bedrooms = $('.counter-box:contains("Bedrooms") .counter-value').text();
+        let beds = $('.counter-box:contains("Beds") .counter-value').text();
+        let bathrooms = $('.counter-box:contains("Bathrooms") .counter-value').text();
+        bedrooms = bedrooms === 'Any' ? null : parseInt(bedrooms);
+        beds = beds === 'Any' ? null : parseInt(beds);
+        bathrooms = bathrooms === 'Any' ? null : parseInt(bathrooms);
+
+        let formData = {
+            amenities: amenities,
+            propertyType: propertyTypes,
+            additionalfeature: additionalfeature,
+            bedrooms: bedrooms,
+            beds: beds,
+            bathrooms: bathrooms,
+            page: page
+        };
+
+        $.ajax({
+            url: "{{ route('filter-property') }}",
+            method: "GET",
+            data: formData,
+            success: function(response) {
+                    console.log(response);
+                 $('.paginationWrap').remove();
+                $('.property-list-container .row.grid30').html(response);
+            },
+            error: function(xhr) {
+                console.log(xhr.responseText);
+            }
+        });
+    }
+
+
+});
+
+$(document).on('click', '.favorite-toggle', function(e) {
+    e.preventDefault();
+    e.stopPropagation();
+
+    let icon = $(this);
+    let propertyId = icon.data('id');
+
+    $.ajax({
+        url: '/toggle-favorite',
+        type: 'POST',
+        data: {  
+            property_id: propertyId,
+            _token: $('meta[name="csrf-token"]').attr('content')
+        },
+        success: function(response) {
+            console.log(response);
+           if(response.status === 'added'){
+                    icon.removeClass('far').addClass('fas active');
+                } else {
+                    icon.removeClass('fas active').addClass('far');
+                }
+           },
+        error: function(xhr) {
+            console.error('Error:', xhr);
+        }
+    });
+});
+
+</script>
+
+ @endsection

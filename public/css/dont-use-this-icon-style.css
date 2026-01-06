@@ -1,0 +1,198 @@
+@font-face {
+  font-family: 'icomoon';
+  src:  url('fonts/icomoon.eot?71cnlf');
+  src:  url('fonts/icomoon.eot?71cnlf#iefix') format('embedded-opentype'),
+    url('fonts/icomoon.ttf?71cnlf') format('truetype'),
+    url('fonts/icomoon.woff?71cnlf') format('woff'),
+    url('fonts/icomoon.svg?71cnlf#icomoon') format('svg');
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+[class^="icon-"], [class*=" icon-"] {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: 'icomoon' !important;
+  speak: never;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+
+.icon-eye:before {
+  content: "\e930";
+}
+.icon-lang-o:before {
+  content: "\e923";
+}
+.icon-login-security-fill:before {
+  content: "\e924";
+}
+.icon-login-security-o:before {
+  content: "\e925";
+}
+.icon-notification-fill .path1:before {
+  content: "\e926";
+  color: rgb(169, 80, 6);
+}
+.icon-notification-fill .path2:before {
+  content: "\e927";
+  margin-left: -0.9140625em;
+  color: rgb(225, 135, 60);
+}
+.icon-notification-o:before {
+  content: "\e928";
+}
+.icon-payments-fill:before {
+  content: "\e929";
+}
+.icon-payments-o:before {
+  content: "\e92a";
+}
+.icon-privacy-fill:before {
+  content: "\e92b";
+  color: #a95006;
+}
+.icon-privacy-o:before {
+  content: "\e92c";
+}
+.icon-travel-work:before {
+  content: "\e92d";
+}
+.icon-user-profile-fill:before {
+  content: "\e92e";
+}
+.icon-user-profile-o:before {
+  content: "\e92f";
+}
+
+.icon-air-condition:before {
+  content: "\e900";
+}
+.icon-arrow-down-sm:before {
+  content: "\e901";
+  font-size: 8px;
+}
+.icon-arrow-up-sm:before {
+  content: "\e902";
+  font-size: 8px;
+}
+.icon-bathroom:before {
+  content: "\e903";
+  color: #5c5c5c;
+}
+.icon-BBQ:before {
+  content: "\e904";
+}
+.icon-bed:before {
+  content: "\e905";
+  color: #5c5c5c;
+}
+.icon-carbon-alarm:before {
+  content: "\e906";
+}
+.icon-circle-tick:before {
+  content: "\e907";
+}
+.icon-exercise-equipment:before {
+  content: "\e908";
+}
+.icon-fire-extinguisher:before {
+  content: "\e909";
+}
+.icon-firepit:before {
+  content: "\e90a";
+}
+.icon-first-aid-kit:before {
+  content: "\e90b";
+}
+.icon-hosue:before {
+  content: "\e90c";
+}
+.icon-hot-tub:before {
+  content: "\e90d";
+}
+.icon-indoor-fire-place:before {
+  content: "\e90e";
+}
+.icon-lake-access:before {
+  content: "\e910";
+}
+.icon-kitchen:before {
+  content: "\e90f";
+}
+.icon-lake-access:before {
+  content: "\e910";
+}
+.icon-out-dine-area:before {
+  content: "\e911";
+}
+.icon-outdoor-shawer:before {
+  content: "\e912";
+}
+.icon-paind-parking:before {
+  content: "\e913";
+}
+.icon-patio:before {
+  content: "\e914";
+}
+.icon-piano:before {
+  content: "\e915";
+}
+.icon-pool:before {
+  content: "\e916";
+}
+.icon-pooltable:before {
+  content: "\e917";
+}
+.icon-room:before {
+  content: "\e918";
+}
+.icon-ski-out-in:before {
+  content: "\e919";
+}
+.icon-sleep:before {
+  content: "\e91a";
+  color: #5c5c5c;
+}
+.icon-smoke-alarm:before {
+  content: "\e91b";
+}
+
+.icon-tv:before {
+  content: "\e91d";
+}
+.icon-upload:before {
+  content: "\e91e";
+  color: #6c2f13;
+  font-size: 25px;
+}
+.icon-user:before {
+  content: "\e91f";
+}
+.icon-user-i:before {
+  content: "\e920";
+  color: #5c5c5c;
+  background-color: #E9E6E4AD;
+}
+.icon-washing-machine:before {
+  content: "\e921";
+}
+.icon-wifi:before {
+  content: "\e922";
+}
+
+
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none; /* For WebKit browsers (Chrome, Safari) */
+    margin: 0; /* Optional: Remove any default margin */
+}

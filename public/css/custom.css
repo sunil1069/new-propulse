@@ -1,0 +1,489 @@
+body {
+  font-family: 'Roboto', sans-serif;
+}
+*{
+  font-family: 'Roboto', sans-serif;
+}
+p{
+    font-size: 13px;
+    font-weight: 400;
+}
+hr{
+    background:#D9D6D6;
+}
+label{
+    font-size: 15px;
+}
+
+.fw-600 {
+    font-weight: 600 !important;
+}
+
+.theme-color {
+    color: #A95006 !important;
+}
+.text-brown{
+  color: #A95006;
+  font-weight: medium;
+}
+.f-15{
+    font-size: 15px;
+    font-weight: 500;
+}
+.f-16{
+    font-size: 16px;
+}
+.page-heading{
+  font-size: 19px;
+  font-weight: bold;
+  margin: 0px;
+}
+.sub-hedaing{
+  font-size: 15px;
+  opacity: 0.79;
+}
+.pane{
+    background: #FFFFFF 0% 0% no-repeat padding-box;
+    border: 1px solid #D9D9D9;
+    border-radius: 5px;
+}
+.pane-header {
+    padding: 18px 24px;
+    font-size: 17px;
+    background: #F8ECE5;
+    color: #000;
+    border-radius: 5px 5px 0px 0px;
+    font-weight: 500;
+}
+.pane-body{
+    padding: 24px 24px;
+}
+.add{
+  width: 23px;
+height: 23px;
+background: #A95006;
+color: white;
+border-radius: 100%;
+}
+
+.custom-border{
+    border: 1px solid #AAA8A8;
+}
+
+
+  
+
+  
+
+ 
+
+.fav-bg{
+  width: 52px;
+  height: 54px;
+  background: #E9E6E4AD;
+  border-radius: 4px 0px 0px 4px;
+}
+
+.icon-pooltable.fav-icons {
+    font-size: 30px;
+}
+.icon-out-dine-area.fav-icons {
+    font-size: 28px;
+}
+.icon-firepit.fav-icons {
+    font-size: 25px;
+}
+.icon-indoor-fire-place.fav-icons {
+    font-size: 27px;
+}
+.icon-ski-out-in.fav-icons {
+    font-size: 28px;
+}
+.icon-outdoor-shawer.fav-icons, .icon-patio.fav-icons {
+    font-size: 26px;
+}
+span.icon-BBQ.fav-icons {
+    font-size: 25px;
+}
+.place-bg{
+  background: #D9D9D9;
+}
+.place-icons{
+  font-size: 17px;
+}
+.discount-pane{
+    padding: 21px 17px;
+    box-shadow: 0px 0px 4px #00000029;
+    border-radius: 5px;
+}
+
+.discount-pane .discount-pane-title{
+  font-size: 15px;
+  font-size: 500;
+  color: #A95006;
+  margin: 0 0 6px 0;
+}
+.week-price{
+  font-weight: 700;
+  font-size: 36px;
+  margin: 0px;
+  display: flex;
+  align-items: flex-end;
+  gap: 6px;
+  color: #000;
+}
+
+.week-price .smybol{
+  color: #000;
+  font-weight: 400;
+}
+
+.week-price input{
+  width: auto;
+  border-radius: 2px;
+  border: none;
+  background: #E9E7E7;
+}
+
+.week-price input:focus{
+  background: #d7d7d7;
+}
+
+.week-price .time{
+  font-size: 15px;
+  color: #4B4B4B;
+}
+
+.guest{
+  color: #303030;
+  font-size: 15px;
+}
+.guest-price{
+  font-size: 23px;
+  font-weight: 600;
+}
+
+.percent{
+  font-size: 22px;
+  color: #000;
+  font-weight: 500;
+}
+
+
+.iconCheckField{
+  position: relative;
+  margin: 0 0 14px 0px;
+}
+
+.iconCheckField input{
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  opacity: 0;
+}
+
+.check-option {
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background-color: #fff;
+  box-shadow: 0px 0px 3px rgba(0, 0, 0, 0.16);
+  border-radius: 5px;
+  padding: 4px;
+  display: flex;
+  height: 100%;
+  position: relative;
+}
+
+.check-option:before {
+  content: "\e91c";
+  font-family: 'icomoon' !important;
+  width: 18px;
+  height: 18px;
+  background: #fff;
+  border: 1px solid #909090;
+  border-radius: 100px;
+  position: absolute;
+  top: 9px;
+  right: 12px;
+  font-size: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  transition: color, background, border-color 0.25s ease-out;
+}
+
+.iconCheckField input[type="checkbox"]:checked + .check-option, .iconCheckField input[type="radio"]:checked + .check-option{
+  outline:1px solid #1DDD45;
+  background: #EFEFEF;
+}
+
+.iconCheckField input[type="checkbox"]:checked + .check-option .iconBg, .iconCheckField input[type="radio"]:checked + .check-option .iconBg{
+  background: rgba(255, 255, 255, 0.68);
+}
+
+.iconCheckField input[type="checkbox"]:checked + .check-option:before, .iconCheckField input[type="radio"]:checked + .check-option:before {
+  background: #1EDD44;
+  border-color: #1EDD44;
+  color: #fff;
+}
+
+.check-option .iconBg {
+    flex: 0 0 62px;
+    background: rgba(233, 230, 228, 0.64);
+    border-radius: 4px  0 0 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #383838;
+    margin: 0 10px 0 0;
+    min-height: 68px;
+}
+
+.check-option .iconBg.iconBgH54 {
+  min-height: 58px;
+  flex: 0 0 52px;
+}
+
+.check-option .iconBg.nmBG {
+  min-height: 82px;
+  flex: 0 0 78px;
+  background: #E9E7E7;
+}
+
+.check-option .iconBg .types-icon{
+  font-size: 30px;
+}
+
+.check-option .iconBg .types-icon.icon-room {
+    font-size: 32px;
+}
+
+.check-option .iconBg .types-icon.icon-user {
+    font-size: 26px;
+}
+
+
+.check-option .iconBg .types-icon.icon-first-aid-kit{
+  font-size: 19px;
+}
+
+.check-option .iconBg .types-icon.icon-fire-extinguisher {
+    font-size: 26px;
+}
+
+.check-option .iconBg .types-icon.icon-tv, .check-option .iconBg .types-icon.icon-washing-machine, .check-option .iconBg .types-icon.icon-beach-access {
+    font-size: 22px;
+}
+
+.check-option .iconBg .types-icon.icon-kitchen, .check-option .iconBg .types-icon.icon-exercise-equipment, .check-option .iconBg .types-icon.icon-login-security-o  {
+    font-size: 24px;
+}
+
+.check-option .iconBg .types-icon.icon-smoke-alarm, .check-option .iconBg .types-icon.icon-carbon-alarm, .check-option .iconBg .types-icon.icon-free-wifi {
+    font-size: 20px;
+}
+
+.check-option .cont{
+  align-self: center;
+}
+
+.check-option .cont h5{
+  font-size: 15px;
+  color: #000000;
+  margin: 0 0 2px 0px;
+  font-weight: 500;
+}
+
+.check-option .cont p{
+  font-size: 13px;
+  color: #000000;
+  margin: 0 0 0px 0px;
+  font-weight: 400;
+}
+
+.check-option:hover {
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.25);
+}
+
+.check-option .check-circle {
+  top: 10px;
+  right: 10px;
+  width: 17px;
+  height: 17px;
+  border: 1px solid #ccc;
+  background-color: #fff;
+  transition: all 0.3s ease;
+}
+
+.check-option input:checked + .check-circle {
+  background-color: #1EDD44;
+  border-color: #1EDD44;
+}
+
+.check-option .check-circle i {
+  font-size: 8px;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.check-option input:checked + .check-circle i {
+  opacity: 1;
+}
+.icon-bg{
+    background: #E9E7E7;
+    border-radius: 4px 0px 0px 4px;
+}
+.add-icons{
+    font-size: 32px;
+    margin: 23px 26px;
+}
+.details{
+    font-size: 16px;
+    font-weight: 600;
+}
+  .form-check-input{
+    height: 23px;
+    width: 23px;
+  }
+  .form-check-label{
+    font-size: 13px;
+  }
+.notes{
+    padding: 19px 24px;
+}
+#prevBtn[disabled],
+#prevBtn:disabled {    
+  border: 1px solid #BBBBBB;    
+  background-color: #BBBBBB !important; 
+  color: #FFFFFF !important;      
+}
+
+
+
+.text-mutted{
+  color:#6D6D6D;
+  font-size: 13px;
+}
+.icon{
+  width: 28px;
+  height: 28px;
+}
+.success-tick{
+  width: 62px;
+  height: 62px;
+  background: #53A724;
+  border-radius: 100%;
+  color: white;
+}
+.success-text{
+  color: #53A724;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.stepsWrap{display: flex; border-bottom: 1px solid #CBCBCB;}
+.stepsWrap .stepsBlock{flex:1; display: flex; align-items: center; padding: 0 0 12px 0; position: relative;}
+.stepsWrap .stepsBlock:after{content: ""; position: absolute; bottom: -1px; height: 2px; background: #A95006; left: 50%; right: 50%; transition: 0.25s ease-out;}
+.stepsWrap .stepsBlock .icon{flex: 0 0 28px; margin: 0 10px 0 0;}
+.stepsWrap .stepsBlock .icon .icon-circle-tick{color: #C7C7C7; font-size:28px;}
+.stepsWrap .stepsBlock .cont{flex: auto;}
+.stepsWrap .stepsBlock .cont h5 { font-size: 15px; margin: 0px; font-weight: 500; color: #000;}
+.stepsWrap .stepsBlock .cont p { font-size: 13px; margin: 0px; color: #6D6D6D}
+.stepsWrap .stepsBlock.completed .icon .icon-circle-tick{color: #05A931;}
+.stepsWrap .stepsBlock.current .icon .icon-circle-tick{color: #A95006;}
+.stepsWrap .stepsBlock.current:after{left: 0; right: 0;}
+
+.place-options-grid { display: flex; flex-wrap: wrap; gap:8px;}
+.place-options-grid .place-option {flex: 0 0 auto;min-width: 152px;}
+
+.numberIcon-fields{border: 1px solid #B2B0B0; padding: 1px; border-radius:4px; display: flex; height: 38px;}
+.numberIcon-fields .icon { width: 41px; height: 34px; display: flex; align-items: center; justify-content: center; background: rgba(233,230,228,0.68); border-radius: 4px 0 0 4px;}
+.numberIcon-fields .icon span{font-size: 16px;}
+
+.numberIcon-fields .fieldWrap { flex: auto; display: flex; align-items: center; justify-content: space-between;}
+.numberIcon-fields .fieldWrap input{width: 100%; height: 100%; border: none; padding: 0 8px; box-shadow: none; font-size: 14px; background: #fff;}
+
+.numberIcon-fields .fieldWrap .arrowBtnWrap { flex: 0 0 auto; display: block; width: 32px;}
+.numberIcon-fields .fieldWrap .arrowBtnWrap button { width: 32px; height: 14px; padding: 0px; border: none; background: none; display: block;}
+
+.numberIcon-fields .fieldWrap .arrowBtnWrap button span{ line-height: 0; display: flex; align-items: center; justify-content: center;}
+.numberIcon-fields .icon .icon-sleep.place-icons {font-size: 12px;}
+.numberIcon-fields .fieldWrap .arrowBtnWrap button span:before {font-size: 6px;}
+
+.imgDeleteBtn{ position: absolute; right: 14px; top: 14px; background: #fff; border-radius: 100px; border: none; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; color: #000;}
+.imgDeleteBtn .icon-delete{font-size: 14px}
+.imgDeleteBtn:hover { color: #ffffff; background: #D81414;}
+
+
+.labelTitle{
+  font-size: 15px;
+  margin: 0 0 12px 0;
+  font-weight: 500;
+  color: #A95006;
+}
+
+.bgLightGrey{
+  background: #F6F6F6 !important;
+}
+
+.guestBasePrice .label {
+    display: flex;
+    align-items: center;
+    font-size: 15px;
+    gap: 4px;
+    color: #303030;
+    margin: 0 0 6px 0;
+}
+
+.guestBasePrice .value {
+    display: flex;
+    align-items: center;
+    font-size: 24px;
+    gap: 4px;
+    color: #000;
+    margin: 0 0 0px 0;
+    font-weight: 500;
+}
+
+.guestBasePrice .value span{
+  margin: 2px 0 0 0;
+  margin: 1px 0 0 0;
+  font-size: 26px;
+}
+
+
+
+
+
+@media (max-width:991px) {
+  .stepsWrap .stepsBlock{display: none;}
+  .stepsWrap .stepsBlock.current{display: flex;}
+}
+
+@media (max-width:767px) {
+  .place-options-grid .place-option {min-width: 31.8%; }
+  .pane-body {padding:28px 18px;}
+}
+
+@media (max-width:500px) {
+  .place-options-grid .place-option {min-width: 48.5%; }
+}
+
+@media (max-width:450px) {
+  .place-options-grid .place-option {flex:auto; }
+}
+
+#successPane {
+  animation: fadeIn 0.5s ease-in-out;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
+

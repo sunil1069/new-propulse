@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="66.6" height="60.4" viewBox="0 0 66.6 60.4">
+  <defs>
+    <radialGradient id="radial-gradient" cx="0.25" cy="0.75" r="0.5" gradientTransform="translate(-2.033 -2.018) rotate(90)" gradientUnits="objectBoundingBox">
+      <stop offset="0.479" stop-color="#e8e9ef"/>
+      <stop offset="1" stop-color="#fff"/>
+    </radialGradient>
+  </defs>
+  <g id="viewOnMap.3e01b667" transform="translate(-0.4 0)">
+    <g id="Group_1" data-name="Group 1">
+      <ellipse id="Ellipse_1" data-name="Ellipse 1" cx="33" cy="9.9" rx="33" ry="9.9" transform="translate(1 40.6)" fill="url(#radial-gradient)"/>
+    </g>
+    <path id="Path_1" data-name="Path 1" d="M1,3.96v8.58a9.24,9.24,0,0,0,9.24,9.24H54.46a7.26,7.26,0,0,1,7.26,7.26h0a7.26,7.26,0,0,1-7.26,7.26H21.651a6.27,6.27,0,0,0-6.27,6.27h0a6.27,6.27,0,0,0,6.27,6.27H34" fill="none" stroke="#a8daff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2" stroke-dasharray="2.5 2.5"/>
+    <path id="Path_2" data-name="Path 2" d="M53.09,20.289C53.09,9.084,43.36,0,32.985,0S14.2,9.084,14.2,20.289a20.767,20.767,0,0,0,8.078,16.672c.2.147,1.819,1.47,2.253,1.864a66.333,66.333,0,0,1,9.774,10.623s1.677-4.522,8.712-10.856c.348-.313,1.656-1.38,1.779-1.47A20.749,20.749,0,0,0,53.09,20.289Z" fill="#39abff" fill-rule="evenodd"/>
+    <path id="Path_3" data-name="Path 3" d="M49.008,20.1c0,8.77-6.582,15.881-14.7,15.881S19.6,28.87,19.6,20.1s6.582-15.88,14.7-15.88S49.008,11.329,49.008,20.1Z" fill="#fff" fill-rule="evenodd"/>
+    <path id="Path_4" data-name="Path 4" d="M42.623,19.292a.87.87,0,0,0-.067-1.21l-7.607-6.934a.92.92,0,0,0-1.237.015l-7.633,7.289a.865.865,0,0,0-.037,1.208l.191.208a.811.811,0,0,0,1.146.091l.57-.532v7.791a.848.848,0,0,0,.83.865h2.975a.848.848,0,0,0,.83-.865V21.767h3.795v5.451a.8.8,0,0,0,.78.865h3.153a.848.848,0,0,0,.83-.865V19.537l.352.322c.194.178.6.035.91-.319Z" fill="#0092fe" fill-rule="evenodd"/>
+    <path id="Path_5" data-name="Path 5" d="M53.09,20.289C53.09,9.084,44.68,0,34.305,0S15.52,9.084,15.52,20.289A20.767,20.767,0,0,0,23.6,36.961c.2.147,1.819,1.47,2.253,1.864,6.819,6.212,8.454,10.623,8.454,10.623s1.677-4.522,8.712-10.856c.348-.313,1.656-1.38,1.779-1.47A20.748,20.748,0,0,0,53.09,20.289Z" fill="#0092fe" fill-rule="evenodd"/>
+    <path id="Path_6" data-name="Path 6" d="M49.008,20.1c0,8.77-6.582,15.881-14.7,15.881S19.6,28.87,19.6,20.1s6.582-15.88,14.7-15.88S49.008,11.329,49.008,20.1Z" fill="#fff" fill-rule="evenodd"/>
+    <g id="Group_2" data-name="Group 2">
+      <path id="Path_7" data-name="Path 7" d="M42.622,19.292a.87.87,0,0,0-.066-1.21l-7.607-6.934a.92.92,0,0,0-1.237.015l-7.633,7.289a.865.865,0,0,0-.037,1.208l.191.208a.811.811,0,0,0,1.145.091l.57-.532v7.791a.848.848,0,0,0,.83.865h2.975a.848.848,0,0,0,.83-.865V21.767h3.795v5.451a.8.8,0,0,0,.78.865h3.153a.848.848,0,0,0,.83-.865V19.537l.352.322c.194.178.6.035.91-.319Z" fill="#0092fe" fill-rule="evenodd"/>
+    </g>
+  </g>
+</svg>
